@@ -478,6 +478,7 @@ class RemoteSyslogOutputTest < Test::Unit::TestCase
   data("host with a port", {target: %[host ""\nport 5571], port: 5571})
   data("host_with_port", {target: %[host_with_port ":5572"], port: 5572})
   def test_write_with_empty_configured_host_sends_to_local_host(data)
+    omit_if(Fluent.windows?, "Windows cannot connect to 0.0.0.0")
     d = create_driver_out_syslog %[
       @type remote_syslog
       #{data[:target]}
