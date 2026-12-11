@@ -1,3 +1,13 @@
+## 1.2.0
+
+* Fix an exception when only `host_with_port` is set [#62](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/62)
+* Point the gem homepage to fluent-plugins-nursery and add metadata links [#67](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/67)
+* Support IPv6 addresses in `host_with_port`, such as `"[2001:db8::1]:514"`. IPv6 needs `protocol tcp` for now [#92](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/92)
+* Use `port` when `host_with_port` has no port [#93](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/93)
+* Add `use_event_time` to send the event time as the syslog timestamp [#94](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/94)
+* Fix sending records when the formatter has `add_newline false` [#95](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/95)
+* Stop sending messages to the local host when a placeholder in `host` or `host_with_port` expands to an empty string. Such a chunk now fails with `Fluent::UnrecoverableError` [#97](https://github.com/fluent-plugins-nursery/fluent-plugin-remote_syslog/pull/97)
+
 ## 1.1.0
 
 * Up rake dependency version for CVE-2020-8130
