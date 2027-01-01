@@ -1,6 +1,6 @@
 # fluent-plugin-remote_syslog
 
-[Fluentd](http://fluentd.org) plugin for output to remote syslog serivce (e.g. [Papertrail](http://papertrailapp.com/))
+[Fluentd](http://fluentd.org) plugin for output to remote syslog service (e.g. [Papertrail](http://papertrailapp.com/))
 
 ## Requirements
 
